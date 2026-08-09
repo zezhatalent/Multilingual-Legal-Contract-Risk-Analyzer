@@ -1,0 +1,36 @@
+==============================================================================
+english_contract.txt | lang: en | clauses: 14 | fairness: 0.678 | risk: Medium | coverage: 0.929
+  [1] General              score=0.0   level=Low    heading='1.'
+  [2] Termination          score=1.0   level=High   heading='2.'
+  [3] Payment              score=1.0   level=High   heading='3.'
+  [4] Indemnity            score=0.95  level=High   heading='4.'
+  [5] Liability            score=0.25  level=Low    heading='5.'
+  [6] Confidentiality      score=0.65  level=High   heading='6.'
+  [7] Force Majeure        score=0.0   level=Low    heading='7.'
+  [8] Intellectual Property score=0.75  level=High   heading='8.'
+  [9] Non-Compete          score=0.55  level=Medium heading='9.'
+  [10] Data Protection      score=0.3   level=Medium heading='10.'
+  [11] Arbitration          score=0.65  level=High   heading='11.'
+  [12] Governing Law        score=0.0   level=Low    heading='12.'
+  [13] Notice               score=0.3   level=Medium heading='13.'
+  [14] Renewal              score=0.45  level=Medium heading='14.'
+  plain(en): This contract contains 6 clauses that are unusually one-sided or risky. They could expose you to termination without notice, unlimited liability, or excessive fees. Fairness index: 0.68/1.00.
+  points_hi[0]: समाप्ति (High जोखिम): किसी भी समय समाप्ति का अधिकार एकतरफा है।; बिना किसी कारण के समाप्ति की अनुमति।; बिना सूचना अवधि के तत्काल समाप्ति।; बिना लिखित सूचना के समाप्ति।; बहुत कम सूचना अवधि (निष्पक्ष अनुबंध 30+ दिन देते हैं)।; केवल एक पक्ष के पूर्ण विवेक पर निर्णय।; समय से पहले बाहर निकलने पर समाप्ति शुल्क। निष्पक्ष मानदंड: पारस्परिक समाप्ति अधिकार और उचित सूचना अवधि (सामान्यतः 30+ दिन)।
+==============================================================================
+hindi_contract.txt | lang: hi | clauses: 14 | fairness: 0.6 | risk: Medium | coverage: 0.857
+  [1] General              score=0.0   level=Low    heading='कलम 1.'
+  [2] Termination          score=1.0   level=High   heading='कलम 2.'
+  [3] Payment              score=1.0   level=High   heading='कलम 3.'
+  [4] Liability            score=0.0   level=Low    heading='कलम 4.'
+  [5] Liability            score=0.8   level=High   heading='कलम 5.'
+  [6] Confidentiality      score=0.75  level=High   heading='कलम 6.'
+  [7] Force Majeure        score=0.3   level=Medium heading='कलम 7.'
+  [8] Intellectual Property score=0.95  level=High   heading='कलम 8.'
+  [9] Non-Compete          score=0.75  level=High   heading='कलम 9.'
+  [10] Data Protection      score=0.55  level=Medium heading='कलम 10.'
+  [11] Arbitration          score=0.65  level=High   heading='कलम 11.'
+  [12] Governing Law        score=0.25  level=Low    heading='कलम 12.'
+  [13] Notice               score=0.3   level=Medium heading='कलम 13.'
+  [14] Renewal              score=0.7   level=High   heading='कलम 14.'
+  plain(en): This contract contains 8 clauses that are unusually one-sided or risky. They could expose you to termination without notice, unlimited liability, or excessive fees. Fairness index: 0.60/1.00.
+  points_hi[0]: समाप्ति (High जोखिम): किसी भी समय समाप्ति का अधिकार एकतरफा है।; बिना किसी कारण के समाप्ति की अनुमति।; बिना सूचना अवधि के तत्काल समाप्ति।; बिना लिखित सूचना के समाप्ति।; बहुत कम सूचना अवधि (निष्पक्ष अनुबंध 30+ दिन देते हैं)।; केवल एक पक्ष के पूर्ण विवेक पर निर्णय।; समय से पहले बाहर निकलने पर समाप्ति शुल्क। निष्पक्ष मानदंड: पारस्परिक समाप्ति अधिकार और उचित सूचना अवधि (सामान्यतः 30+ दिन)।
